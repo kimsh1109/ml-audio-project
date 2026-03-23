@@ -64,10 +64,10 @@ print("훈련 데이터 X의 shape:", train_x[0].shape)
 
 
 # 테스트 데이터 metadata 경로 지정
-test_metadata_path = '../2501ml_data/label/test_label.txt'
+test_metadata_path = '2501ml_data/label/test_label.txt'
 
 #테스트 데이터 경로 지정
-test_data_path = '../2501ml_data/test'
+test_data_path = '2501ml_data/test'
 
 #테스트 데이터의 음성 파일과 레이블을 저장할 리스트 초기화
 test_file_names = []
